@@ -16,7 +16,7 @@ license-files = [
 ]
 requires-python = ">=3.10"
 authors = [
-    { name = "file-bricks", email = "support@lukasgeiger.com" }
+    { name = "file-bricks", email = "kontakt@lukas-geiger-ai.de" }
 ]
 keywords = [
     "app-launcher",

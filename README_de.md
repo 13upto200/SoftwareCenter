@@ -4,10 +4,8 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Pytest 260+ Passed](https://img.shields.io/badge/pytest-260%2B%20passed-brightgreen.svg)](https://docs.pytest.org/)
 [![Plattformen: Windows | macOS | Linux](https://img.shields.io/badge/Plattformen-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/file-bricks/SoftwareCenter)
 [![Datenschutz: lokal orientiert](https://img.shields.io/badge/Datenschutz-lokal--orientiert-brightgreen.svg)](SECURITY.md)
-[![Sicherheit: 48h SLA](https://img.shields.io/badge/Sicherheit-48h%20SLA-blue.svg)](SECURITY.md)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](LICENSE)
 [![GUI: PySide6](https://img.shields.io/badge/GUI-PySide6-green.svg)](https://doc.qt.io/qtforpython-6/)
 [![Ecosystem: file-bricks](https://img.shields.io/badge/Ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
@@ -87,15 +85,6 @@ SoftwareCenter adressiert gezielte Workflow-Engpässe über vier klar definierte
 | **Persona 2: Software-Entwickler & DevOps-Engineers** | Entwickler mit projektbezogenen Launchern, CLI-Tools, portablen Apps und venv-Skripten. | Vermischung von Dev-Toolchains im allgemeinen Startmenü; speicherhungrige Launcher-Hintergrunddienste. | SoftwareCenter und LaunchBoards haben getrennte Produktidentitäten; Windows-Dateistarts fordern, soweit unterstützt, das Zielverzeichnis als Arbeitsverzeichnis an. Das ist keine projektbezogene Entwicklungsumgebung; das Verhalten hängt vom Betriebssystem und Zielprogramm ab. |
 | **Persona 3: Nutzer mit mehreren Workstations** | Nutzer, die Profile manuell zwischen mehreren Workstations übertragen. | Absolute Pfade funktionieren auf einem anderen Gerät möglicherweise nicht; Labels und optionale Notizen können private Details enthalten. | Versionierter Export/Import über `softwarecenter-profile-v1.json`; Pfade und Notizen vor dem Teilen prüfen. Nach Bestätigung ersetzt der Import das aktuelle Profil; Zieldateien werden nicht kopiert. |
 | **Persona 4: Datenschutzbewusste Nutzer** | Nutzer, die lokal gespeicherte Organizer-Einstellungen und keine integrierten Konto- oder Telemetriefunktionen bevorzugen. | Gespeicherte Pfade und Notizen können lokale Details offenlegen; geöffnete URLs oder gestartete Programme können Netzwerkkommunikation auslösen. | Im geprüften Organizer-Code gibt es keine Konto-, Telemetrie- oder Cloud-Sync-Funktion. Vertraulichkeit, Null-Egress für gestartete Prozesse und die Rechte von Zielprogrammen werden nicht garantiert. |
-
-### Relevante Suchbegriffe
-
-- `SoftwareCenter Desktop Schnellstarter Python`
-- `file-bricks SoftwareCenter Anwendungsverwaltung`
-- `Lokaler Programmstarter mit Reitern und Kategorien`
-- `Desktop Verknüpfungs-Manager ohne Cloud-Zwang`
-- `Open Source App Launcher Deutsch Windows`
-- `SoftwareCenter vs LaunchBoards Profil Umschaltung`
 
 <a id="vergleichsmatrix-gegenüber-alternativen"></a>
 ## Fähigkeiten und Grenzen von SoftwareCenter
@@ -317,7 +306,7 @@ aktualisiert `README/screenshots/store/` mit vier erzeugten Store-Screenshots un
 
 ## Sicherheitsrichtlinie
 
-[SECURITY.md](SECURITY.md) beschreibt unterstützte Versionen, Meldewege für Schwachstellen, die erklärte erste Rückmeldung innerhalb von 48 Stunden und die Triage innerhalb von 5 Werktagen. Die Richtlinienaussagen sind kein Laufzeitnachweis.
+[SECURITY.md](SECURITY.md) beschreibt unterstützte Versionen, Meldewege für Schwachstellen, die angestrebte erste Rückmeldung innerhalb von 48 Stunden und die Triage innerhalb von 5 Werktagen. Die Richtlinienaussagen sind kein Laufzeitnachweis.
 
 ## Drittanbieter-Lizenzen & Governance
 

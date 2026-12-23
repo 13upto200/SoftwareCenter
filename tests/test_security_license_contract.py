@@ -35,7 +35,7 @@ def test_dependency_vulnerability_floors() -> None:
     assert "Pillow>=12.3.0" in pyproject_text, "pyproject.toml test dependencies must require Pillow>=12.3.0"
     assert "PyInstaller>=6.10.0" in pyproject_text, "pyproject.toml build dependencies must require PyInstaller>=6.10.0"
     assert "altgraph>=0.17.4" in pyproject_text, "pyproject.toml build dependencies must require altgraph>=0.17.4"
-    assert "support@lukasgeiger.com" in pyproject_text, "pyproject.toml must specify official maintainer support email"
+    assert "kontakt@lukas-geiger-ai.de" in pyproject_text, "pyproject.toml must specify official maintainer support email"
 
 
 def test_third_party_licenses_complete_and_accurate() -> None:
@@ -135,10 +135,7 @@ def test_security_policy_bilingual_and_sla() -> None:
     assert "## Deutsch" in content, "SECURITY.md must have Deutsch section"
 
     # Designated response channels
-    assert "security@file-bricks.org" in content, "security@file-bricks.org contact missing"
-    assert "security@open-bricks.org" in content, "security@open-bricks.org contact missing"
-    assert "security@ellmos.ai" in content, "security@ellmos.ai contact missing"
-    assert "support@lukasgeiger.com" in content, "support@lukasgeiger.com contact missing"
+    assert "kontakt@lukas-geiger-ai.de" in content, "kontakt@lukas-geiger-ai.de contact missing"
 
     # Strict SLA commitments
     assert "48" in content, "48h initial acknowledgment SLA missing"

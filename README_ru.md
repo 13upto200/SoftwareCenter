@@ -4,10 +4,8 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Авторство: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Pytest: более 260 тестов пройдено](https://img.shields.io/badge/pytest-260%2B%20passed-brightgreen.svg)](https://docs.pytest.org/)
 [![Платформы: Windows | macOS | Linux](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/file-bricks/SoftwareCenter)
 [![Конфиденциальность: локальная работа в приоритете](https://img.shields.io/badge/privacy-local--first-brightgreen.svg)](SECURITY.md)
-[![Безопасность: SLA 48 ч](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Лицензия: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Интерфейс: PySide6](https://img.shields.io/badge/GUI-PySide6-green.svg)](https://doc.qt.io/qtforpython-6/)
 [![Экосистема: file-bricks](https://img.shields.io/badge/Ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
@@ -90,15 +88,6 @@ SoftwareCenter помогает устранять конкретные затр
 | **Группа 2: индивидуальные разработчики и DevOps-инженеры** | Управляют цепочками инструментов, CLI-обёртками, переносимыми приложениями и виртуальными окружениями. | Смешение инструментов разработки с обычными программами в меню «Пуск»; тяжёлые службы запуска, расходующие память. | У SoftwareCenter и LaunchBoards разные идентификаторы приложений; при запуске файлов в Windows программа по возможности запрашивает каталог целевого файла как рабочий. Это не менеджер окружений проекта; поведение зависит от ОС и целевого приложения. |
 | **Группа 3: пользователи нескольких рабочих станций** | Вручную переносят профили между рабочими станциями. | Абсолютные пути могут не разрешиться на другом устройстве; метки и необязательные заметки могут содержать личные сведения. | Версионируемый экспорт и импорт `softwarecenter-profile-v1.json`; перед передачей проверьте пути и заметки. После подтверждения импорт заменяет текущий профиль; целевые файлы не копируются. |
 | **Группа 4: пользователи, заботящиеся о конфиденциальности** | Предпочитают локально сохранённые настройки органайзера и отсутствие встроенной учётной записи или телеметрии. | Сохранённые пути и заметки могут раскрывать локальные сведения; открытие URL или запуск программы может приводить к сетевому обмену. | В изученном коде органайзера нет функций учётной записи, телеметрии или облачной синхронизации. Не гарантируются конфиденциальность данных, отсутствие исходящего трафика у запущенных процессов или поведение целевых программ с точки зрения привилегий. |
-
-### Поисковые запросы с выраженным намерением
-
-- `SoftwareCenter Python desktop launcher`
-- `PySide6 desktop shortcut manager`
-- `local-first desktop organizer python`
-- `portable shortcut launcher without cloud account`
-- `SoftwareCenter vs LaunchBoards profile switcher`
-- `privacy friendly Windows app launcher with tabs`
 
 <a id="comparative-matrix-vs-alternatives"></a>
 ## Возможности и границы SoftwareCenter

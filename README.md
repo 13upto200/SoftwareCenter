@@ -4,10 +4,8 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Pytest 260+ Passed](https://img.shields.io/badge/pytest-260%2B%20passed-brightgreen.svg)](https://docs.pytest.org/)
 [![Platforms: Windows | macOS | Linux](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/file-bricks/SoftwareCenter)
 [![Privacy: local-first design](https://img.shields.io/badge/privacy-local--first-brightgreen.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GUI: PySide6](https://img.shields.io/badge/GUI-PySide6-green.svg)](https://doc.qt.io/qtforpython-6/)
 [![Ecosystem: file-bricks](https://img.shields.io/badge/Ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
@@ -87,15 +85,6 @@ SoftwareCenter is designed to address specific workflow bottlenecks across four 
 | **Persona 2: Solo Developers & DevOps Engineers** | Developers managing toolchains, CLI wrappers, portable apps, and virtual environments. | Mixing dev tools into consumer start menus; heavy launcher daemons consuming memory. | SoftwareCenter and LaunchBoards have separate app identities; Windows file launches request the target directory as working directory where supported. This is not a project-environment manager, and target behavior remains OS- and app-dependent. |
 | **Persona 3: Multi-PC Workstation Operators** | Users who manually move profiles between workstations. | Absolute paths may not resolve on another device; labels and optional notes may contain private details. | Versioned `softwarecenter-profile-v1.json` export/import; review paths and notes before sharing. Import replaces the current profile after confirmation; target files are not copied. |
 | **Persona 4: Privacy-Conscious Users** | People who prefer locally stored organizer settings and no in-app account or telemetry feature. | Saved paths and notes can reveal local details; opening a URL or launched program can communicate over the network. | The inspected organizer code has no account, telemetry, or cloud-sync feature. It does not guarantee confidentiality, zero egress for launched processes, or the privilege behavior of target programs. |
-
-### High-Intent Search Phrases
-
-- `SoftwareCenter Python desktop launcher`
-- `PySide6 desktop shortcut manager`
-- `local-first desktop organizer python`
-- `portable shortcut launcher without cloud account`
-- `SoftwareCenter vs LaunchBoards profile switcher`
-- `privacy friendly Windows app launcher with tabs`
 
 <a id="comparative-matrix-vs-alternatives"></a>
 ## SoftwareCenter Capabilities & Boundaries
