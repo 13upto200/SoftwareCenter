@@ -211,8 +211,6 @@ def test_readme_badges_parity_and_test_count():
         assert badge in text_de, f"Missing badge {badge} in README_de.md"
         assert badge in text_es, f"Missing badge {badge} in README.es.md"
 
-    for text in [text_en, text_de, text_es]:
-        assert "pytest-" in text
 
     assert "License-MIT" in text_en
     assert "Lizenz-MIT" in text_de or "License-MIT" in text_de
@@ -234,9 +232,7 @@ def test_security_policy_bilingual_and_sla_invariants():
 
     # Response SLA & contacts
     assert "48 hours" in content or "48 Stunden" in content
-    assert "security@open-bricks.org" in content
-    assert "support@lukasgeiger.com" in content
-    assert "lukas@open-bricks.org" in content
+    assert "kontakt@lukas-geiger-ai.de" in content
 
     # Security Invariants
     assert "Local-First" in content

@@ -57,7 +57,7 @@ SoftwareCenter strictly guarantees:
 | **INV-DUAL-05** | **Multi-Identity Boundary Isolation** | Absolute isolation between `SoftwareCenter` and sister profile `LaunchBoards` across QSettings namespaces, mutex names, and store packages. |
 | **INV-A11Y-06** | **Accessibility & Navigation Parity** | Standard keyboard navigation, visible focus indicators, and accessible widget labels across both Tile and List modes. |
 | **INV-HYGIENE-07** | **Multi-Host Conflict Guard** | Multi-host synchronization artifacts (`*-WORKSTATION*`, `*-ASUS-GEI*`, `*.sync-conflict-*`) are ignored and blocked by gitignore. |
-| **INV-SLA-08** | **Security Response SLA** | Committed 48-hour response SLA and 5-business-day triage commitment for reported security vulnerabilities (`SECURITY.md`). |
+| **INV-SLA-08** | **Security Response SLA** | Targeted 48-hour response and 5-business-day triage goal for reported security vulnerabilities (`SECURITY.md`). |
 | **INV-PARITY-09** | **Tier-2 Multi-Language Parity** | Complete 6-language translation catalog parity (`de`, `en`, `es`, `zh`, `ja`, `ru`) with deterministic 4-stage fallback and tri-lingual docs. |
 | **INV-ZEROCOPY-10** | **Permissive Licensing & Zero Copyleft** | Permissive MIT codebase with dynamically linked LGPL-3.0 Qt components; clean separation of build-only tools under PyInstaller exception. |
 
